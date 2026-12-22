@@ -1,0 +1,13 @@
+# Compiled Java output
+out/
+target/
+*.class
+
+# Local library records may contain user-entered information
+data/
+
+# IDE and operating system files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
